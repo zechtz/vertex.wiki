@@ -139,15 +139,18 @@ Proper startup order ensures dependencies are available when services start.
 
 ### Setting Service Order
 
-1. **Navigate to Dependencies**:
-   - Go to **"Dependencies"** in the sidebar
-   - Or click **"Configure Dependencies"** in your profile
+1. **Navigate to Configurations**:
+   - Go to **"Configurations"** in the sidebar
+   - Click **"New Configuration"** in your profile
+   - Add a **"Configuration Name"**
 
 2. **Drag & Drop Ordering**:
    - **Registry Services** (like Eureka): Order 1-2
    - **Config Services**: Order 3-4  
    - **Infrastructure** (Gateway, Auth): Order 5-10
    - **Business Services**: Order 11+
+
+When you're done, just save and apply the configuration and it will become the default configuration
 
 ### Recommended Startup Order
 ```
